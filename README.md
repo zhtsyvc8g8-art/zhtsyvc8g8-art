@@ -5,8 +5,8 @@
 | Project | What I found |
 | --- | --- |
 | [Does a model trained on hotline data work elsewhere?](https://github.com/zhtsyvc8g8-art/hotline-model-generalization) | Models that were 91% accurate on one source of human trafficking data dropped to 60–73% on another |
-| [Predicting personal loan acceptance](https://github.com/zhtsyvc8g8-art/loan-acceptance-prediction) | Marketing campaign: contacting 223 of 680 customers reached 189 of the 192 who accepted the offer |
-| [EU funding and regional need](https://github.com/zhtsyvc8g8-art/eu-funding-project) | Across 4,053 projects, funding followed rural areas rather than unemployment |
+| [Which customers should a bank contact?](https://github.com/zhtsyvc8g8-art/loan-acceptance-prediction) | By contacting only a third of customers, a random forest would reach 98% of those who accept the offer. It beat a neural network on 19 of 20 data splits |
+| [Does EU money reach the regions that need it most?](https://github.com/zhtsyvc8g8-art/eu-funding-project) | CZK 9.8 billion in funding seemed to favour districts with low unemployment. Counting only the people it could actually reach made that link disappear |
 
 ### Skills
 
